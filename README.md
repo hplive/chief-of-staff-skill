@@ -1,5 +1,7 @@
 # Chief of staff
 
+> **This skill has moved.** It now lives in [hplive/claude-skills](https://github.com/hplive/claude-skills/tree/main/chief-of-staff), next to the author's other skills. This repository is archived and will not be updated. Install it from there.
+
 A skill for Claude that runs your work like a small company instead of a pile of chats.
 
 If you use an AI assistant for everything, you probably end the day having jumped between a dozen conversations: one for the site, one for the proposals, one for the invoices. Each one knows its own corner and none of them knows what you decided yesterday. This skill gives that work a shape:
